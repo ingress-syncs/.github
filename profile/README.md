@@ -1,8 +1,8 @@
 <div align="center">
 
 <p>
-  ![Bun](https://shields.io)
-  ![TypeScript](https://shields.io)
+ ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
+ ![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=fff)
 </p>
 
 # SYNCS PROJECT
