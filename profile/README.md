@@ -1,9 +1,8 @@
 <div align="center">
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=11161b" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Bun-native-18181b?style=flat-square&logo=bun&logoColor=f9f1e1&labelColor=11161b" alt="Bun" />
-  <img src="https://img.shields.io/badge/SQLite-WAL-003B57?style=flat-square&logo=sqlite&logoColor=white&labelColor=11161b" alt="SQLite WAL" />
+  ![Bun](https://shields.io)
+  ![TypeScript](https://shields.io)
 </p>
 
 # SYNCS PROJECT
