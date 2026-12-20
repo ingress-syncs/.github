@@ -3,7 +3,7 @@
 # SYNCS PROJECT
 
 [![Nginx](https://img.shields.io/badge/Nginx-009639?&style=for-the-badge&logo=nginx&logoColor=fff)](https://github.com/nginx/nginx)
-[![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=fff)](https://github.com/oven-sh/bun)
+[![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=fff)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)](https://github.com/microsoft/typescript)
 [![SQLite](https://img.shields.io/badge/SQLite-4169E1?style=for-the-badge&logo=SQLite&logoColor=fff)](https://github.com/sqlite/sqlite)
 
